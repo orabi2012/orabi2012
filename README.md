@@ -40,8 +40,6 @@ Most of it lives in private repositories.
 ## Open source
 
 - [oratech-nextjs-product-workflow](https://github.com/orabi2012/oratech-nextjs-product-workflow): an agent skill to plan, scaffold, build and review Next.js + NestJS + Prisma products, with RTL / LTR support
-- [wp-ubiqfy-integration](https://github.com/orabi2012/wp-ubiqfy-integration): a NestJS bridge that lets WooCommerce stores sell digital vouchers
-- [salla-smart-chat-integration](https://github.com/orabi2012/salla-smart-chat-integration): the same voucher integration for Salla stores
 
 ## Background
 
