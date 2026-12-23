@@ -15,7 +15,7 @@ I build products end to end: database, API, web interface and deployment.
 | Data | PostgreSQL · MySQL · MongoDB · SQL Server · Prisma · Sequelize |
 | Testing | Jest · Vitest · Playwright |
 | DevOps & hosting | Docker · Docker Compose · GitHub Actions · Nginx · PM2 · Linux VPS · aaPanel |
-| Desktop & mobile | VB.NET · C# · MS Access · Flutter |
+| Desktop | VB.NET · C# · MS Access |
 
 ## Servers & deployment
 
